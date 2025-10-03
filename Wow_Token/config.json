@@ -1,0 +1,14 @@
+{
+  "1423682926314262610": {
+    "guild_id": 1423682926314262610,
+    "channel_id": 1423682927329411137,
+    "threshold": 200000,
+    "alerts_enabled": false,
+    "last_price": null,
+    "price_above_threshold": false,
+    "last_alert_time": null,
+    "created_at": "2025-10-03T15:42:03.315649",
+    "alert_count": 0,
+    "last_updated": "2025-10-03T15:42:32.399079"
+  }
+}

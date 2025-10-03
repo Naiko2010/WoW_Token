@@ -1,0 +1,850 @@
+2025-10-03 11:48:50,785 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 11:48:50,785 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 11:48:50,788 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 11:48:50,791 - discord.client - INFO - logging in using static token
+2025-10-03 11:48:52,016 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 11:48:52,018 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 11:48:52,019 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 11:48:52,631 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 11:48:53,969 - WoWTokenBot - ERROR - Error ejecutando bot: Shard ID None is requesting privileged intents that have not been explicitly enabled in the developer portal. It is recommended to go to https://discord.com/developers/applications/ and explicitly enable the privileged intents within your application's page. If this is not possible, then consider disabling the privileged intents instead.
+2025-10-03 11:49:19,874 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 11:49:19,875 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 11:49:19,877 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 11:49:19,879 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 11:49:19,879 - discord.client - INFO - logging in using static token
+2025-10-03 11:49:21,102 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 11:49:21,105 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 11:49:21,106 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 11:49:52,397 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 11:49:53,780 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: f3f4c78e609915919b92c6a03c8b69a9).
+2025-10-03 11:50:19,716 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 11:50:19,717 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 11:50:19,718 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 11:50:19,720 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 11:50:19,721 - discord.client - INFO - logging in using static token
+2025-10-03 11:50:20,940 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 11:50:20,944 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 11:50:20,946 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 11:50:21,328 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 11:50:22,460 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: b23eeb5fc23a64c443e08bdb1ce0c847).
+2025-10-03 11:50:24,472 - WoWTokenBot - INFO - Bot listo, iniciando monitor de precios...
+2025-10-03 11:50:24,473 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 11:50:24,477 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 11:50:24,478 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 11:50:25,783 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 11:50:27,022 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 2,982,440,000 oro
+2025-10-03 11:50:27,024 - PriceHistory - INFO - No se encontró historial previo
+2025-10-03 11:50:27,026 - PriceHistory - INFO - Historial guardado: 1 entradas
+2025-10-03 11:51:38,029 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 11:51:38,030 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 11:51:38,032 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 11:51:38,033 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 11:51:38,034 - discord.client - INFO - logging in using static token
+2025-10-03 11:51:39,632 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 11:51:39,636 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 11:51:39,637 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 11:51:40,157 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 11:51:40,940 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 85ae7d86bd34e34f86b29a53df793aa0).
+2025-10-03 11:51:42,977 - WoWTokenBot - INFO - Bot listo, iniciando monitor de precios...
+2025-10-03 11:51:42,978 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 11:51:42,980 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 11:51:42,981 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 11:51:44,150 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 11:51:45,239 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 2,982,440,000 oro
+2025-10-03 11:51:45,242 - PriceHistory - INFO - Historial cargado: 1 entradas
+2025-10-03 11:51:45,244 - PriceHistory - INFO - Historial guardado: 2 entradas
+2025-10-03 11:52:20,639 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 11:52:21,834 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 11:52:23,267 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 2,982,440,000 oro
+2025-10-03 11:52:23,269 - PriceHistory - INFO - Historial cargado: 2 entradas
+2025-10-03 11:52:23,900 - WoWTokenBot - INFO - Reporte detallado solicitado por gargn en Servidor de n
+2025-10-03 11:53:42,991 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 11:53:44,262 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 11:53:45,810 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 2,982,440,000 oro
+2025-10-03 11:53:45,814 - PriceHistory - INFO - Historial cargado: 2 entradas
+2025-10-03 11:53:45,817 - PriceHistory - INFO - Historial guardado: 3 entradas
+2025-10-03 11:54:50,923 - discord.client - ERROR - Attempting a reconnect in 1.45s
+Traceback (most recent call last):
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 1067, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-b.discord.gg:443 ssl:default [getaddrinfo failed]
+2025-10-03 11:55:13,543 - discord.gateway - INFO - Shard ID None has successfully RESUMED session 85ae7d86bd34e34f86b29a53df793aa0.
+2025-10-03 11:55:42,983 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 11:55:46,384 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 11:55:50,848 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 2,982,440,000 oro
+2025-10-03 11:55:50,852 - PriceHistory - INFO - Historial cargado: 3 entradas
+2025-10-03 11:55:50,854 - PriceHistory - INFO - Historial guardado: 4 entradas
+2025-10-03 11:57:42,980 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 11:57:45,517 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 11:57:47,056 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 2,982,440,000 oro
+2025-10-03 11:57:47,059 - PriceHistory - INFO - Historial cargado: 4 entradas
+2025-10-03 11:57:47,061 - PriceHistory - INFO - Historial guardado: 5 entradas
+2025-10-03 11:59:23,196 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 11:59:23,197 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 11:59:23,199 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 11:59:23,201 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 11:59:23,202 - discord.client - INFO - logging in using static token
+2025-10-03 11:59:24,336 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 11:59:24,339 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 11:59:24,340 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 11:59:24,849 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 11:59:25,982 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 93b3cc700ff26c61e21d5682f12d314c).
+2025-10-03 11:59:28,002 - WoWTokenBot - INFO - Bot listo, iniciando monitor de precios...
+2025-10-03 11:59:28,003 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 11:59:28,005 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 11:59:28,006 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 11:59:29,443 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 11:59:31,299 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,391 oro (raw: 2,993,910,000)
+2025-10-03 11:59:31,303 - PriceHistory - INFO - Historial cargado: 5 entradas
+2025-10-03 11:59:31,305 - PriceHistory - INFO - Historial guardado: 6 entradas
+2025-10-03 12:00:27,340 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 12:00:27,341 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 12:00:27,343 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 12:00:27,344 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 12:00:27,345 - discord.client - INFO - logging in using static token
+2025-10-03 12:00:28,851 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 12:00:28,855 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 12:00:28,856 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 12:00:29,326 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 12:00:32,646 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: af4e2e5fc317c16eeb9ad14b39ba5c1f).
+2025-10-03 12:00:34,667 - WoWTokenBot - INFO - Bot listo, iniciando monitor de precios...
+2025-10-03 12:00:34,667 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 12:00:34,669 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 12:00:34,670 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 12:00:35,811 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 12:00:37,156 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,391 oro (raw: 2,993,910,000)
+2025-10-03 12:00:37,160 - PriceHistory - INFO - Historial cargado: 6 entradas
+2025-10-03 12:00:37,163 - PriceHistory - INFO - Historial guardado: 7 entradas
+2025-10-03 12:00:50,081 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 12:00:51,272 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 12:00:53,014 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,391 oro (raw: 2,993,910,000)
+2025-10-03 12:00:53,017 - PriceHistory - INFO - Historial cargado: 7 entradas
+2025-10-03 12:00:53,425 - WoWTokenBot - INFO - Reporte detallado solicitado por gargn en Servidor de n
+2025-10-03 12:02:34,682 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 12:02:35,724 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 12:02:37,053 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,391 oro (raw: 2,993,910,000)
+2025-10-03 12:02:37,057 - PriceHistory - INFO - Historial cargado: 7 entradas
+2025-10-03 12:02:37,061 - PriceHistory - INFO - Historial guardado: 8 entradas
+2025-10-03 12:02:58,908 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 12:03:00,251 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 12:03:01,949 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,391 oro (raw: 2,993,910,000)
+2025-10-03 12:03:02,352 - WoWTokenBot - INFO - Consulta de precio por gargn en Servidor de n
+2025-10-03 13:09:54,433 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 13:09:54,543 - discord.client - ERROR - Attempting a reconnect in 1.33s
+Traceback (most recent call last):
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 1067, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-c.discord.gg:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:54,932 - WoWTokenAPI - ERROR - Excepción obteniendo token de Blizzard: Cannot connect to host us.battle.net:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:54,961 - WoWTokenAPI - ERROR - No se pudo obtener token de acceso
+2025-10-03 13:09:55,014 - WoWTokenAPI - WARNING - API oficial falló, intentando API alternativa...
+2025-10-03 13:09:55,044 - WoWTokenAPI - ERROR - Excepción consultando API alternativa: Cannot connect to host data.wowtoken.app:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:55,061 - WoWTokenAPI - ERROR - Todas las APIs fallaron
+2025-10-03 13:09:55,075 - WoWTokenBot - WARNING - Error obteniendo precio (intentos fallidos: 1)
+2025-10-03 13:09:55,088 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 13:09:55,114 - WoWTokenAPI - ERROR - Excepción obteniendo token de Blizzard: Cannot connect to host us.battle.net:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:55,154 - WoWTokenAPI - ERROR - No se pudo obtener token de acceso
+2025-10-03 13:09:55,181 - WoWTokenAPI - WARNING - API oficial falló, intentando API alternativa...
+2025-10-03 13:09:55,204 - WoWTokenAPI - ERROR - Excepción consultando API alternativa: Cannot connect to host data.wowtoken.app:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:55,215 - WoWTokenAPI - ERROR - Todas las APIs fallaron
+2025-10-03 13:09:55,257 - WoWTokenBot - WARNING - Error obteniendo precio (intentos fallidos: 2)
+2025-10-03 13:09:55,287 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 13:09:55,313 - WoWTokenAPI - ERROR - Excepción obteniendo token de Blizzard: Cannot connect to host us.battle.net:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:55,328 - WoWTokenAPI - ERROR - No se pudo obtener token de acceso
+2025-10-03 13:09:55,336 - WoWTokenAPI - WARNING - API oficial falló, intentando API alternativa...
+2025-10-03 13:09:55,344 - WoWTokenAPI - ERROR - Excepción consultando API alternativa: Cannot connect to host data.wowtoken.app:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:55,350 - WoWTokenAPI - ERROR - Todas las APIs fallaron
+2025-10-03 13:09:55,355 - WoWTokenBot - WARNING - Error obteniendo precio (intentos fallidos: 3)
+2025-10-03 13:09:55,361 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 13:09:55,367 - WoWTokenAPI - ERROR - Excepción obteniendo token de Blizzard: Cannot connect to host us.battle.net:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:55,373 - WoWTokenAPI - ERROR - No se pudo obtener token de acceso
+2025-10-03 13:09:55,381 - WoWTokenAPI - WARNING - API oficial falló, intentando API alternativa...
+2025-10-03 13:09:55,382 - WoWTokenAPI - ERROR - Excepción consultando API alternativa: Cannot connect to host data.wowtoken.app:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:55,389 - WoWTokenAPI - ERROR - Todas las APIs fallaron
+2025-10-03 13:09:55,397 - WoWTokenBot - WARNING - Error obteniendo precio (intentos fallidos: 4)
+2025-10-03 13:09:55,409 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 13:09:55,421 - WoWTokenAPI - ERROR - Excepción obteniendo token de Blizzard: Cannot connect to host us.battle.net:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:55,434 - WoWTokenAPI - ERROR - No se pudo obtener token de acceso
+2025-10-03 13:09:55,455 - WoWTokenAPI - WARNING - API oficial falló, intentando API alternativa...
+2025-10-03 13:09:55,465 - WoWTokenAPI - ERROR - Excepción consultando API alternativa: Cannot connect to host data.wowtoken.app:443 ssl:default [getaddrinfo failed]
+2025-10-03 13:09:55,471 - WoWTokenAPI - ERROR - Todas las APIs fallaron
+2025-10-03 13:09:55,478 - WoWTokenBot - WARNING - Error obteniendo precio (intentos fallidos: 5)
+2025-10-03 13:09:55,509 - WoWTokenBot - ERROR - Demasiados errores de API, pausando monitor temporalmente
+2025-10-03 13:09:56,910 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2025-10-03 13:10:02,840 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: d9bc018da48c77aa4a03b25dfd1ec3bc).
+2025-10-03 13:10:04,855 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 13:10:04,857 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 14:17:56,541 - WoWTokenBot - ERROR - Error en monitor de precios: Task is already launched and is not completed.
+2025-10-03 14:17:57,305 - discord.client - ERROR - Attempting a reconnect in 0.43s
+Traceback (most recent call last):
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11001] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 1067, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-c.discord.gg:443 ssl:default [getaddrinfo failed]
+2025-10-03 14:17:57,809 - discord.client - ERROR - Attempting a reconnect in 1.87s
+Traceback (most recent call last):
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1532, in _create_direct_connection
+    hosts = await self._resolve_host(host, port, traces=traces)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1148, in _resolve_host
+    return await asyncio.shield(resolved_host_task)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1179, in _resolve_host_with_throttle
+    addrs = await self._resolver.resolve(host, port, family=self._family)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\resolver.py", line 40, in resolve
+    infos = await self._loop.getaddrinfo(
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    ...<5 lines>...
+    )
+    ^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\asyncio\base_events.py", line 939, in getaddrinfo
+    return await self.run_in_executor(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        None, getaddr_func, host, port, family, type, proto, flags)
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\concurrent\futures\thread.py", line 59, in run
+    result = self.fn(*self.args, **self.kwargs)
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\socket.py", line 977, in getaddrinfo
+    for res in _socket.getaddrinfo(host, port, family, type, proto, flags):
+               ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+socket.gaierror: [Errno 11004] getaddrinfo failed
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\client.py", line 724, in connect
+    self.ws = await asyncio.wait_for(coro, timeout=60.0)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Program Files\WindowsApps\PythonSoftwareFoundation.Python.3.13_3.13.2032.0_x64__qbz5n2kfra8p0\Lib\asyncio\tasks.py", line 507, in wait_for
+    return await fut
+           ^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\gateway.py", line 383, in from_client
+    socket = await client.http.ws_connect(str(url))
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\discord\http.py", line 566, in ws_connect
+    return await self.__session.ws_connect(url, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 1067, in _ws_connect
+    resp = await self.request(
+           ^^^^^^^^^^^^^^^^^^^
+    ...<11 lines>...
+    )
+    ^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 770, in _request
+    resp = await handler(req)
+           ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\client.py", line 725, in _connect_and_send_request
+    conn = await self._connector.connect(
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+        req, traces=traces, timeout=real_timeout
+        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+    )
+    ^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 642, in connect
+    proto = await self._create_connection(req, traces, timeout)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1209, in _create_connection
+    _, proto = await self._create_direct_connection(req, traces, timeout)
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\.venv\Lib\site-packages\aiohttp\connector.py", line 1538, in _create_direct_connection
+    raise ClientConnectorDNSError(req.connection_key, exc) from exc
+aiohttp.client_exceptions.ClientConnectorDNSError: Cannot connect to host gateway-us-east1-c.discord.gg:443 ssl:default [getaddrinfo failed]
+2025-10-03 14:18:00,687 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2025-10-03 14:18:07,188 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: dfd117e5b04d8bc2a46fe8b9b4aa06cc).
+2025-10-03 14:18:09,210 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 14:18:09,211 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 14:22:13,656 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 14:22:13,657 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 14:22:13,659 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 14:22:13,660 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 14:22:13,660 - discord.client - INFO - logging in using static token
+2025-10-03 14:22:15,016 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 14:22:15,021 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 14:22:15,023 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 14:22:15,417 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 14:22:16,094 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: a0ce03ac4e6448e85b8de279e4c402e6).
+2025-10-03 14:22:18,139 - WoWTokenBot - INFO - Bot listo, iniciando monitor de precios...
+2025-10-03 14:22:18,140 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 14:22:18,143 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 14:22:18,144 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 14:22:19,188 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 14:22:20,545 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 300,123 oro (raw: 3,001,230,000)
+2025-10-03 14:22:20,551 - PriceHistory - INFO - Historial cargado y corregido: 8 entradas
+2025-10-03 14:22:20,555 - PriceHistory - INFO - Historial guardado: 9 entradas
+2025-10-03 14:26:00,594 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 14:26:00,595 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 14:26:00,597 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 14:26:00,599 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 14:26:00,600 - discord.client - INFO - logging in using static token
+2025-10-03 14:26:02,116 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 14:26:02,122 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 14:26:02,123 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 14:26:02,734 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 14:26:05,678 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: c9b13011c1ef2cefaa11ea4af5a6082b).
+2025-10-03 14:26:07,692 - WoWTokenBot - INFO - Bot listo, iniciando monitor de precios...
+2025-10-03 14:26:07,693 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 14:26:07,695 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 14:26:07,697 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 14:26:08,683 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 14:26:09,947 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 300,123 oro (raw: 3,001,230,000)
+2025-10-03 14:26:09,954 - PriceHistory - INFO - Historial cargado y corregido: 9 entradas
+2025-10-03 14:26:09,957 - PriceHistory - INFO - Historial guardado: 10 entradas
+2025-10-03 14:28:07,698 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 14:28:13,110 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 14:28:16,367 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 300,123 oro (raw: 3,001,230,000)
+2025-10-03 14:28:16,370 - PriceHistory - INFO - Historial cargado y corregido: 10 entradas
+2025-10-03 14:28:16,372 - PriceHistory - INFO - Historial guardado: 11 entradas
+2025-10-03 14:28:35,404 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 14:28:36,328 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 14:28:37,580 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 300,123 oro (raw: 3,001,230,000)
+2025-10-03 14:28:37,583 - PriceHistory - INFO - Historial cargado y corregido: 11 entradas
+2025-10-03 14:28:37,931 - WoWTokenBot - INFO - Reporte detallado solicitado por gargn en Servidor de n
+2025-10-03 14:30:07,699 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 14:30:08,558 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 14:30:09,823 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 300,123 oro (raw: 3,001,230,000)
+2025-10-03 14:30:09,826 - PriceHistory - INFO - Historial cargado y corregido: 11 entradas
+2025-10-03 14:30:09,829 - PriceHistory - INFO - Historial guardado: 12 entradas
+2025-10-03 14:32:07,699 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 14:32:12,193 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 14:32:14,090 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 300,123 oro (raw: 3,001,230,000)
+2025-10-03 14:32:14,123 - PriceHistory - INFO - Historial cargado y corregido: 12 entradas
+2025-10-03 14:32:14,126 - PriceHistory - INFO - Historial guardado: 13 entradas
+2025-10-03 14:34:07,704 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 14:34:08,797 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 14:34:11,999 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 300,123 oro (raw: 3,001,230,000)
+2025-10-03 14:34:12,002 - PriceHistory - INFO - Historial cargado y corregido: 13 entradas
+2025-10-03 14:34:12,004 - PriceHistory - INFO - Historial guardado: 14 entradas
+2025-10-03 14:36:07,710 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 14:36:09,545 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 14:36:11,376 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 300,123 oro (raw: 3,001,230,000)
+2025-10-03 14:36:11,378 - PriceHistory - INFO - Historial cargado y corregido: 14 entradas
+2025-10-03 14:36:11,380 - PriceHistory - INFO - Historial guardado: 15 entradas
+2025-10-03 14:38:07,703 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 14:38:08,743 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 14:38:10,182 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 300,123 oro (raw: 3,001,230,000)
+2025-10-03 14:38:10,185 - PriceHistory - INFO - Historial cargado y corregido: 15 entradas
+2025-10-03 14:38:10,187 - PriceHistory - INFO - Historial guardado: 16 entradas
+2025-10-03 14:40:07,704 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 14:40:08,807 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 14:40:10,198 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 298,680 oro (raw: 2,986,800,000)
+2025-10-03 14:40:10,200 - PriceHistory - INFO - Historial cargado y corregido: 16 entradas
+2025-10-03 14:40:10,202 - PriceHistory - INFO - Historial guardado: 17 entradas
+2025-10-03 15:11:25,002 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:14:40,088 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 15:14:40,089 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 15:14:40,091 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 15:14:40,092 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 15:14:40,092 - discord.client - INFO - logging in using static token
+2025-10-03 15:14:41,937 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 15:14:41,940 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 15:14:41,942 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 15:14:42,454 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 15:14:43,524 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 2869de548caf77d01ae17aa3edc61ba7).
+2025-10-03 15:14:45,632 - WoWTokenBot - INFO - Bot listo, iniciando monitor de precios...
+2025-10-03 15:14:45,633 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 15:14:45,634 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 15:14:45,635 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:14:46,847 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:14:48,290 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,771 oro (raw: 2,977,710,000)
+2025-10-03 15:14:48,295 - PriceHistory - INFO - Historial cargado y corregido: 17 entradas
+2025-10-03 15:14:48,298 - PriceHistory - INFO - Historial guardado: 18 entradas
+2025-10-03 15:15:07,747 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:15:10,121 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:15:11,838 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,771 oro (raw: 2,977,710,000)
+2025-10-03 15:15:12,562 - WoWTokenBot - INFO - Consulta de precio por gargn en Servidor de n
+2025-10-03 15:15:35,487 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:15:36,406 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:15:37,555 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,771 oro (raw: 2,977,710,000)
+2025-10-03 15:15:37,557 - PriceHistory - INFO - Historial cargado y corregido: 18 entradas
+2025-10-03 15:15:38,065 - WoWTokenBot - INFO - Reporte detallado solicitado por gargn en Servidor de n
+2025-10-03 15:16:45,640 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:16:46,768 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:16:48,026 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,771 oro (raw: 2,977,710,000)
+2025-10-03 15:16:48,029 - PriceHistory - INFO - Historial cargado y corregido: 18 entradas
+2025-10-03 15:16:48,032 - PriceHistory - INFO - Historial guardado: 19 entradas
+2025-10-03 15:19:27,350 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 15:19:27,350 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 15:19:27,351 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 15:19:27,352 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 15:19:27,353 - discord.client - INFO - logging in using static token
+2025-10-03 15:19:29,413 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 15:19:29,416 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 15:19:29,417 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 15:19:30,059 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 15:19:32,145 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 81ac51e78d2e167d041c4c72fc4a1a3a).
+2025-10-03 15:19:34,160 - WoWTokenBot - INFO - Bot listo, iniciando monitor de precios...
+2025-10-03 15:19:34,161 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 15:19:34,164 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 15:19:34,165 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:19:35,101 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:19:36,342 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:19:36,345 - PriceHistory - INFO - Historial cargado y corregido: 27 entradas
+2025-10-03 15:19:36,348 - PriceHistory - INFO - Historial guardado: 28 entradas
+2025-10-03 15:19:48,092 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:19:48,935 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:19:50,071 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:19:50,075 - PriceHistory - INFO - Historial cargado y corregido: 28 entradas
+2025-10-03 15:19:50,604 - WoWTokenBot - INFO - Reporte detallado solicitado por gargn en Servidor de n
+2025-10-03 15:21:34,167 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:21:35,342 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:21:36,821 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:21:36,823 - PriceHistory - INFO - Historial cargado y corregido: 28 entradas
+2025-10-03 15:21:36,826 - PriceHistory - INFO - Historial guardado: 29 entradas
+2025-10-03 15:23:34,169 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:23:35,471 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:23:36,676 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:23:36,690 - PriceHistory - INFO - Historial cargado y corregido: 29 entradas
+2025-10-03 15:23:36,692 - PriceHistory - INFO - Historial guardado: 30 entradas
+2025-10-03 15:25:34,170 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:25:35,038 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:25:36,369 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:25:36,403 - PriceHistory - INFO - Historial cargado y corregido: 30 entradas
+2025-10-03 15:25:36,407 - PriceHistory - INFO - Historial guardado: 31 entradas
+2025-10-03 15:27:55,318 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 15:27:55,318 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 15:27:55,320 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 15:27:55,323 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 15:27:55,323 - discord.client - INFO - logging in using static token
+2025-10-03 15:27:56,570 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 15:27:56,574 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 15:27:56,575 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 15:27:57,081 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 15:27:58,106 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 8381b03a6110d4b49d5ff8000aedc62e).
+2025-10-03 15:28:00,114 - WoWTokenBot - INFO - Bot listo, iniciando monitor de precios...
+2025-10-03 15:28:00,115 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 15:28:00,116 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 15:28:00,117 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:28:01,176 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:28:02,447 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:28:02,450 - PriceHistory - INFO - Historial cargado y corregido: 31 entradas
+2025-10-03 15:28:02,453 - PriceHistory - INFO - Historial guardado: 32 entradas
+2025-10-03 15:28:17,814 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:28:18,732 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:28:19,894 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:28:19,897 - PriceHistory - INFO - Historial cargado y corregido: 32 entradas
+2025-10-03 15:28:20,605 - MatplotlibGraphGenerator - INFO - Gráfico generado: C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\temp_charts\wow_token_chart_20251003_152820.png
+2025-10-03 15:28:22,380 - WoWTokenBot - INFO - Reporte detallado con gráfico enviado a gargn en Servidor de n
+2025-10-03 15:30:00,131 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:30:01,393 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:30:02,621 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:30:02,623 - PriceHistory - INFO - Historial cargado y corregido: 32 entradas
+2025-10-03 15:30:02,626 - PriceHistory - INFO - Historial guardado: 33 entradas
+2025-10-03 15:32:00,124 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:32:01,182 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:32:03,324 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:32:03,338 - PriceHistory - INFO - Historial cargado y corregido: 33 entradas
+2025-10-03 15:32:03,340 - PriceHistory - INFO - Historial guardado: 34 entradas
+2025-10-03 15:34:00,121 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:34:02,647 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:34:04,593 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:34:04,595 - PriceHistory - INFO - Historial cargado y corregido: 34 entradas
+2025-10-03 15:34:04,597 - PriceHistory - INFO - Historial guardado: 35 entradas
+2025-10-03 15:37:47,517 - discord.client - WARNING - PyNaCl is not installed, voice will NOT be supported
+2025-10-03 15:37:47,518 - WoWTokenBot - INFO - Bot inicializado con configuración cargada
+2025-10-03 15:37:47,520 - WoWTokenBot - INFO - Iniciando bot...
+2025-10-03 15:37:47,522 - discord.ext.commands.bot - WARNING - Privileged message content intent is missing, commands may not work as expected.
+2025-10-03 15:37:47,523 - discord.client - INFO - logging in using static token
+2025-10-03 15:37:48,749 - WoWTokenBot - INFO - Configurando bot...
+2025-10-03 15:37:48,752 - ConfigManager - INFO - Configuración cargada: 0 servidores
+2025-10-03 15:37:48,753 - WoWTokenBot - INFO - Monitor de precios iniciado (intervalo: 120s)
+2025-10-03 15:37:49,159 - WoWTokenBot - INFO - Sincronizados 4 comandos slash
+2025-10-03 15:37:50,285 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: fd618951fe35e60bf65a85c7439376ec).
+2025-10-03 15:37:52,297 - WoWTokenBot - INFO - Bot listo, iniciando monitor de precios...
+2025-10-03 15:37:52,298 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 15:37:52,299 - WoWTokenBot - INFO - Activo en 2 servidores, 0 configurados
+2025-10-03 15:37:52,300 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:37:53,458 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:37:54,791 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 297,735 oro (raw: 2,977,350,000)
+2025-10-03 15:37:54,794 - PriceHistory - INFO - Historial cargado y corregido: 35 entradas
+2025-10-03 15:37:54,797 - PriceHistory - INFO - Historial guardado: 36 entradas
+2025-10-03 15:38:25,333 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:38:26,530 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:38:27,761 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,385 oro (raw: 2,993,850,000)
+2025-10-03 15:38:27,765 - PriceHistory - INFO - Historial cargado y corregido: 36 entradas
+2025-10-03 15:38:29,117 - MatplotlibGraphGenerator - INFO - Gráfico 3 días generado: C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\temp_charts\wow_token_3days_20251003_153827.png (21 puntos)
+2025-10-03 15:38:30,940 - WoWTokenBot - INFO - Reporte detallado con gráfico enviado a gargn en Servidor de n
+2025-10-03 15:39:52,313 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:39:53,265 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:39:54,596 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,385 oro (raw: 2,993,850,000)
+2025-10-03 15:39:54,598 - PriceHistory - INFO - Historial cargado y corregido: 36 entradas
+2025-10-03 15:39:54,601 - PriceHistory - INFO - Historial guardado: 37 entradas
+2025-10-03 15:40:47,263 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:40:48,424 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:40:49,808 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,385 oro (raw: 2,993,850,000)
+2025-10-03 15:40:49,811 - PriceHistory - INFO - Historial cargado y corregido: 37 entradas
+2025-10-03 15:40:50,763 - MatplotlibGraphGenerator - INFO - Gráfico 3 días generado: C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\temp_charts\wow_token_3days_20251003_154049.png (20 puntos)
+2025-10-03 15:40:52,354 - WoWTokenBot - INFO - Reporte detallado con gráfico enviado a gargn en Servidor de n
+2025-10-03 15:41:41,095 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:41:42,118 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:41:43,445 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,385 oro (raw: 2,993,850,000)
+2025-10-03 15:41:43,860 - WoWTokenBot - INFO - Consulta de precio por gargn en Servidor de n
+2025-10-03 15:41:52,308 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:41:53,684 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:41:54,918 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,385 oro (raw: 2,993,850,000)
+2025-10-03 15:41:54,921 - PriceHistory - INFO - Historial cargado y corregido: 37 entradas
+2025-10-03 15:41:54,925 - PriceHistory - INFO - Historial guardado: 38 entradas
+2025-10-03 15:42:03,319 - ConfigManager - INFO - Configuración guardada exitosamente
+2025-10-03 15:42:03,320 - ConfigManager - INFO - Configuración actualizada para servidor 1423682926314262610
+2025-10-03 15:42:03,723 - WoWTokenBot - INFO - Servidor 1423682926314262610 configurado por gargn
+2025-10-03 15:42:09,022 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 15:42:09,867 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 15:42:11,197 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 299,385 oro (raw: 2,993,850,000)
+2025-10-03 15:42:11,201 - PriceHistory - INFO - Historial cargado y corregido: 38 entradas
+2025-10-03 15:42:12,423 - MatplotlibGraphGenerator - INFO - Gráfico 3 días generado: C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\temp_charts\wow_token_3days_20251003_154211.png (20 puntos)
+2025-10-03 15:42:13,864 - WoWTokenBot - INFO - Reporte detallado con gráfico enviado a gargn en Servidor de n
+2025-10-03 15:42:32,402 - ConfigManager - INFO - Configuración guardada exitosamente
+2025-10-03 15:42:32,402 - ConfigManager - INFO - Alertas desactivadas para servidor 1423682926314262610
+2025-10-03 15:42:32,977 - WoWTokenBot - INFO - Alertas desactivadas para servidor 1423682926314262610 por gargn
+2025-10-03 16:06:40,544 - discord.gateway - WARNING - Shard ID None has stopped responding to the gateway. Closing and restarting.
+2025-10-03 16:06:40,547 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:06:41,125 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2025-10-03 16:06:41,354 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:06:42,405 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:06:42,406 - PriceHistory - INFO - Historial cargado y corregido: 38 entradas
+2025-10-03 16:06:42,409 - PriceHistory - INFO - Historial guardado: 39 entradas
+2025-10-03 16:06:42,409 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:06:43,165 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:06:44,223 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:06:44,224 - PriceHistory - INFO - Historial cargado y corregido: 39 entradas
+2025-10-03 16:06:44,225 - PriceHistory - INFO - Historial guardado: 40 entradas
+2025-10-03 16:06:44,226 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:06:45,128 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:06:46,263 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:06:46,264 - PriceHistory - INFO - Historial cargado y corregido: 40 entradas
+2025-10-03 16:06:46,265 - PriceHistory - INFO - Historial guardado: 41 entradas
+2025-10-03 16:06:46,266 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:06:47,013 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 30ae5294839ba2444c6812794f8b59d2).
+2025-10-03 16:06:47,047 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:06:48,466 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:06:48,469 - PriceHistory - INFO - Historial cargado y corregido: 41 entradas
+2025-10-03 16:06:48,470 - PriceHistory - INFO - Historial guardado: 42 entradas
+2025-10-03 16:06:48,471 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:06:49,052 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 16:06:49,053 - WoWTokenBot - INFO - Activo en 2 servidores, 1 configurados
+2025-10-03 16:06:49,337 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:06:50,566 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:06:50,568 - PriceHistory - INFO - Historial cargado y corregido: 42 entradas
+2025-10-03 16:06:50,569 - PriceHistory - INFO - Historial guardado: 43 entradas
+2025-10-03 16:06:50,569 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:06:51,381 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:06:52,508 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:06:52,509 - PriceHistory - INFO - Historial cargado y corregido: 43 entradas
+2025-10-03 16:06:52,510 - PriceHistory - INFO - Historial guardado: 44 entradas
+2025-10-03 16:06:52,511 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:06:53,529 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:06:54,971 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:06:54,971 - PriceHistory - INFO - Historial cargado y corregido: 44 entradas
+2025-10-03 16:06:54,972 - PriceHistory - INFO - Historial guardado: 45 entradas
+2025-10-03 16:06:54,973 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:06:55,989 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:06:57,240 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:06:57,241 - PriceHistory - INFO - Historial cargado y corregido: 45 entradas
+2025-10-03 16:06:57,242 - PriceHistory - INFO - Historial guardado: 46 entradas
+2025-10-03 16:06:57,242 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:06:58,140 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:06:59,262 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:06:59,263 - PriceHistory - INFO - Historial cargado y corregido: 46 entradas
+2025-10-03 16:06:59,264 - PriceHistory - INFO - Historial guardado: 47 entradas
+2025-10-03 16:06:59,266 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:07:00,085 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:07:01,417 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:07:01,418 - PriceHistory - INFO - Historial cargado y corregido: 47 entradas
+2025-10-03 16:07:01,419 - PriceHistory - INFO - Historial guardado: 48 entradas
+2025-10-03 16:07:01,419 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:07:02,543 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:07:03,679 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:07:03,680 - PriceHistory - INFO - Historial cargado y corregido: 48 entradas
+2025-10-03 16:07:03,682 - PriceHistory - INFO - Historial guardado: 49 entradas
+2025-10-03 16:07:03,682 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:07:04,793 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:07:06,126 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:07:06,129 - PriceHistory - INFO - Historial cargado y corregido: 49 entradas
+2025-10-03 16:07:06,130 - PriceHistory - INFO - Historial guardado: 50 entradas
+2025-10-03 16:07:28,861 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:07:29,883 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:07:31,316 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:07:31,318 - PriceHistory - INFO - Historial cargado y corregido: 50 entradas
+2025-10-03 16:07:31,820 - MatplotlibGraphGenerator - INFO - Gráfico 3 días generado: C:\Users\maxip\OneDrive\Desktop\Projectos\Wow_Token\temp_charts\wow_token_3days_20251003_160731.png (20 puntos)
+2025-10-03 16:07:33,583 - WoWTokenBot - INFO - Reporte detallado con gráfico enviado a gargn en Servidor de n
+2025-10-03 16:07:52,308 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:07:53,333 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:07:54,470 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:07:54,471 - PriceHistory - INFO - Historial cargado y corregido: 50 entradas
+2025-10-03 16:07:54,472 - PriceHistory - INFO - Historial guardado: 51 entradas
+2025-10-03 16:09:52,299 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:09:53,452 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:09:54,679 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:09:54,682 - PriceHistory - INFO - Historial cargado y corregido: 51 entradas
+2025-10-03 16:09:54,685 - PriceHistory - INFO - Historial guardado: 52 entradas
+2025-10-03 16:11:52,313 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:11:53,463 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:11:54,793 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:11:54,796 - PriceHistory - INFO - Historial cargado y corregido: 52 entradas
+2025-10-03 16:11:54,798 - PriceHistory - INFO - Historial guardado: 53 entradas
+2025-10-03 16:13:52,305 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:13:53,476 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:13:54,704 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:13:54,707 - PriceHistory - INFO - Historial cargado y corregido: 53 entradas
+2025-10-03 16:13:54,711 - PriceHistory - INFO - Historial guardado: 54 entradas
+2025-10-03 16:15:52,314 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:15:53,429 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:15:54,716 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:15:54,718 - PriceHistory - INFO - Historial cargado y corregido: 54 entradas
+2025-10-03 16:15:54,721 - PriceHistory - INFO - Historial guardado: 55 entradas
+2025-10-03 16:17:52,306 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:17:53,396 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:17:54,831 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 301,098 oro (raw: 3,010,980,000)
+2025-10-03 16:17:54,835 - PriceHistory - INFO - Historial cargado y corregido: 55 entradas
+2025-10-03 16:17:54,838 - PriceHistory - INFO - Historial guardado: 56 entradas
+2025-10-03 16:19:52,314 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:19:53,411 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:19:54,950 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 302,783 oro (raw: 3,027,830,000)
+2025-10-03 16:19:54,953 - PriceHistory - INFO - Historial cargado y corregido: 56 entradas
+2025-10-03 16:19:54,955 - PriceHistory - INFO - Historial guardado: 57 entradas
+2025-10-03 16:31:31,978 - discord.gateway - WARNING - Shard ID None has stopped responding to the gateway. Closing and restarting.
+2025-10-03 16:31:31,980 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:31:32,741 - discord.gateway - INFO - Shard ID None session has been invalidated.
+2025-10-03 16:31:33,039 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:31:34,272 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 302,783 oro (raw: 3,027,830,000)
+2025-10-03 16:31:34,273 - PriceHistory - INFO - Historial cargado y corregido: 57 entradas
+2025-10-03 16:31:34,274 - PriceHistory - INFO - Historial guardado: 58 entradas
+2025-10-03 16:31:34,275 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:31:35,193 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:31:36,505 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 302,783 oro (raw: 3,027,830,000)
+2025-10-03 16:31:36,506 - PriceHistory - INFO - Historial cargado y corregido: 58 entradas
+2025-10-03 16:31:36,508 - PriceHistory - INFO - Historial guardado: 59 entradas
+2025-10-03 16:31:36,508 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:31:37,435 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:31:38,757 - discord.gateway - INFO - Shard ID None has connected to Gateway (Session ID: 8f9308fc0e94fff9eb9d63e28618a281).
+2025-10-03 16:31:38,959 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 302,783 oro (raw: 3,027,830,000)
+2025-10-03 16:31:38,961 - PriceHistory - INFO - Historial cargado y corregido: 59 entradas
+2025-10-03 16:31:38,962 - PriceHistory - INFO - Historial guardado: 60 entradas
+2025-10-03 16:31:38,963 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:31:40,005 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:31:40,776 - WoWTokenBot - INFO - Bot conectado como Wow_Token_Alert_n#7507 (ID: 1423394660080029919)
+2025-10-03 16:31:40,777 - WoWTokenBot - INFO - Activo en 2 servidores, 1 configurados
+2025-10-03 16:31:41,086 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 302,783 oro (raw: 3,027,830,000)
+2025-10-03 16:31:41,087 - PriceHistory - INFO - Historial cargado y corregido: 60 entradas
+2025-10-03 16:31:41,089 - PriceHistory - INFO - Historial guardado: 61 entradas
+2025-10-03 16:31:41,090 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:31:41,952 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:31:43,077 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 302,783 oro (raw: 3,027,830,000)
+2025-10-03 16:31:43,078 - PriceHistory - INFO - Historial cargado y corregido: 61 entradas
+2025-10-03 16:31:43,079 - PriceHistory - INFO - Historial guardado: 62 entradas
+2025-10-03 16:31:52,301 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:31:53,146 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:31:54,337 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 302,783 oro (raw: 3,027,830,000)
+2025-10-03 16:31:54,338 - PriceHistory - INFO - Historial cargado y corregido: 62 entradas
+2025-10-03 16:31:54,340 - PriceHistory - INFO - Historial guardado: 63 entradas
+2025-10-03 16:33:52,301 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:33:53,429 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:33:54,918 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 302,783 oro (raw: 3,027,830,000)
+2025-10-03 16:33:54,951 - PriceHistory - INFO - Historial cargado y corregido: 63 entradas
+2025-10-03 16:33:54,955 - PriceHistory - INFO - Historial guardado: 64 entradas
+2025-10-03 16:35:52,303 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:35:53,650 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:35:54,983 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 302,783 oro (raw: 3,027,830,000)
+2025-10-03 16:35:54,986 - PriceHistory - INFO - Historial cargado y corregido: 64 entradas
+2025-10-03 16:35:54,989 - PriceHistory - INFO - Historial guardado: 65 entradas
+2025-10-03 16:37:52,301 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:37:53,565 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:37:55,302 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 302,783 oro (raw: 3,027,830,000)
+2025-10-03 16:37:55,305 - PriceHistory - INFO - Historial cargado y corregido: 65 entradas
+2025-10-03 16:37:55,308 - PriceHistory - INFO - Historial guardado: 66 entradas
+2025-10-03 16:39:52,312 - WoWTokenAPI - INFO - Token expirado, obteniendo nuevo token...
+2025-10-03 16:39:53,368 - WoWTokenAPI - INFO - Token de Blizzard obtenido exitosamente
+2025-10-03 16:39:54,801 - WoWTokenAPI - INFO - Precio obtenido de Blizzard: 303,205 oro (raw: 3,032,050,000)
+2025-10-03 16:39:54,804 - PriceHistory - INFO - Historial cargado y corregido: 66 entradas
+2025-10-03 16:39:54,807 - PriceHistory - INFO - Historial guardado: 67 entradas

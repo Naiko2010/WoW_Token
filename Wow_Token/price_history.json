@@ -1,0 +1,341 @@
+{
+  "prices": [
+    {
+      "price": 298244,
+      "timestamp": "2025-10-03T11:50:27.025419",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 298244,
+      "timestamp": "2025-10-03T11:51:45.242943",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 298244,
+      "timestamp": "2025-10-03T11:53:45.814858",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 298244,
+      "timestamp": "2025-10-03T11:55:50.852830",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 298244,
+      "timestamp": "2025-10-03T11:57:47.060241",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 299391,
+      "timestamp": "2025-10-03T11:59:31.304040",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 299391,
+      "timestamp": "2025-10-03T12:00:37.160979",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 299391,
+      "timestamp": "2025-10-03T12:02:37.058545",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 300123,
+      "timestamp": "2025-10-03T14:22:20.553480",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 300123,
+      "timestamp": "2025-10-03T14:26:09.954804",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 300123,
+      "timestamp": "2025-10-03T14:28:16.370602",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 300123,
+      "timestamp": "2025-10-03T14:30:09.827847",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 300123,
+      "timestamp": "2025-10-03T14:32:14.124635",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 300123,
+      "timestamp": "2025-10-03T14:34:12.002772",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 300123,
+      "timestamp": "2025-10-03T14:36:11.379215",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 300123,
+      "timestamp": "2025-10-03T14:38:10.185835",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 298680,
+      "timestamp": "2025-10-03T14:40:10.201308",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 297771,
+      "timestamp": "2025-10-03T15:14:48.296682",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 297771,
+      "timestamp": "2025-10-03T15:16:48.030436",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 295000,
+      "timestamp": "2025-10-03T15:19:03.806242",
+      "source": "test_1"
+    },
+    {
+      "price": 297000,
+      "timestamp": "2025-10-03T15:19:03.807940",
+      "source": "test_2"
+    },
+    {
+      "price": 299000,
+      "timestamp": "2025-10-03T15:19:03.810539",
+      "source": "test_3"
+    },
+    {
+      "price": 305000,
+      "timestamp": "2025-10-03T15:19:03.813762",
+      "source": "test_4"
+    },
+    {
+      "price": 302000,
+      "timestamp": "2025-10-03T15:19:03.817315",
+      "source": "test_5"
+    },
+    {
+      "price": 298000,
+      "timestamp": "2025-10-03T15:19:03.820315",
+      "source": "test_6"
+    },
+    {
+      "price": 301000,
+      "timestamp": "2025-10-03T15:19:03.822485",
+      "source": "test_7"
+    },
+    {
+      "price": 303000,
+      "timestamp": "2025-10-03T15:19:03.825918",
+      "source": "test_8"
+    },
+    {
+      "price": 297735,
+      "timestamp": "2025-10-03T15:19:36.345620",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 297735,
+      "timestamp": "2025-10-03T15:21:36.824308",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 297735,
+      "timestamp": "2025-10-03T15:23:36.690875",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 297735,
+      "timestamp": "2025-10-03T15:25:36.404758",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 297735,
+      "timestamp": "2025-10-03T15:28:02.451896",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 297735,
+      "timestamp": "2025-10-03T15:30:02.624514",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 297735,
+      "timestamp": "2025-10-03T15:32:03.338986",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 297735,
+      "timestamp": "2025-10-03T15:34:04.596256",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 297735,
+      "timestamp": "2025-10-03T15:37:54.795500",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 299385,
+      "timestamp": "2025-10-03T15:39:54.599370",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 299385,
+      "timestamp": "2025-10-03T15:41:54.922444",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:06:42.407416",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:06:44.224665",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:06:46.265108",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:06:48.469980",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:06:50.568314",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:06:52.509863",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:06:54.972222",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:06:57.241316",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:06:59.264260",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:07:01.418730",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:07:03.681049",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:07:06.129463",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:07:54.471975",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:09:54.683689",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:11:54.796923",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:13:54.708608",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:15:54.719232",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301098,
+      "timestamp": "2025-10-03T16:17:54.835734",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 302783,
+      "timestamp": "2025-10-03T16:19:54.953816",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 302783,
+      "timestamp": "2025-10-03T16:31:34.273984",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 302783,
+      "timestamp": "2025-10-03T16:31:36.507265",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 302783,
+      "timestamp": "2025-10-03T16:31:38.961847",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 302783,
+      "timestamp": "2025-10-03T16:31:41.089235",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 302783,
+      "timestamp": "2025-10-03T16:31:43.078968",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 302783,
+      "timestamp": "2025-10-03T16:31:54.339224",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 302783,
+      "timestamp": "2025-10-03T16:33:54.953187",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 302783,
+      "timestamp": "2025-10-03T16:35:54.987101",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 302783,
+      "timestamp": "2025-10-03T16:37:55.306191",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 303205,
+      "timestamp": "2025-10-03T16:39:54.804984",
+      "source": "blizzard_official"
+    }
+  ],
+  "last_updated": "2025-10-03T16:39:54.805003",
+  "total_entries": 67
+}
