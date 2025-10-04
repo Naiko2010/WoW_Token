@@ -12,9 +12,9 @@ import asyncio
 class PriceHistory:
     """Maneja el historial de precios para gráficos y análisis"""
     
-    def __init__(self, history_file: str = "price_history.json", max_entries: int = 288):
+    def __init__(self, history_file: str = "price_history.json", max_entries: int = 864):
         self.history_file = history_file
-        self.max_entries = max_entries  # 288 = 24h con checks cada 5 min
+        self.max_entries = max_entries  # 864 = 72h con checks cada 5 min (3 días para análisis completo)
         self.history = []
         self.logger = logging.getLogger('PriceHistory')
         
@@ -523,6 +523,110 @@ def format_simple_price(price: int, previous_price: Optional[int] = None) -> str
         message += f" {direction} {variation} oro ({formatter.format_percentage(percentage)})"
     
     return message
+
+async def generate_micro_trading_report(current_price: int, source: str = "API") -> tuple[str, str]:
+    """
+    Genera un reporte de micro-trading de 1 hora con gráfico matplotlib
+    Returns: (mensaje_texto, ruta_imagen)
+    """
+    try:
+        # Asegurar que el historial esté cargado
+        await price_history.load_history()
+        
+        # Obtener datos de la última hora (máximo 12 puntos = 1 hora cada 5 min)
+        recent_entries = price_history.history[-12:]  # Últimos 12 puntos
+        recent_prices = [entry['price'] for entry in recent_entries]
+        recent_timestamps = [entry['timestamp'] for entry in recent_entries]
+        
+        # Agregar precio actual si no está en la lista
+        if not recent_prices or recent_prices[-1] != current_price:
+            recent_prices.append(current_price)
+            recent_timestamps.append(datetime.now().isoformat())
+        
+        # Generar gráfico de 1 hora con matplotlib
+        chart_path = None
+        if len(recent_prices) >= 2:
+            try:
+                chart_path = matplotlib_generator.generate_hourly_price_chart(
+                    recent_prices, 
+                    recent_timestamps
+                )
+                # Limpiar gráficos antiguos
+                matplotlib_generator.cleanup_old_charts()
+            except Exception as chart_error:
+                logging.getLogger('Utils').warning(f"Error generando gráfico 1 hora: {chart_error}")
+                chart_path = None
+        
+        # Calcular estadísticas de micro-trading
+        if len(recent_prices) >= 2:
+            initial_price = recent_prices[0]
+            price_change = current_price - initial_price
+            percent_change = (price_change / initial_price) * 100 if initial_price > 0 else 0
+            
+            # Volatilidad
+            import statistics
+            volatility = statistics.stdev(recent_prices) if len(recent_prices) > 1 else 0
+            
+            # Máximo y mínimo de la sesión
+            session_max = max(recent_prices)
+            session_min = min(recent_prices)
+            
+            # Determinar señal de trading
+            if percent_change >= 0.15:
+                signal = "🔴 VENDER - Precio subiendo fuerte"
+                signal_emoji = "📈"
+            elif percent_change <= -0.15:
+                signal = "🟢 COMPRAR - Precio bajando, oportunidad"
+                signal_emoji = "📉"
+            elif volatility > current_price * 0.002:  # > 0.2% del precio
+                signal = "⚠️ VOLÁTIL - Oportunidad de scalping"
+                signal_emoji = "⚡"
+            else:
+                signal = "🟡 ESTABLE - Esperar señal clara"
+                signal_emoji = "⏸️"
+        else:
+            price_change = 0
+            percent_change = 0
+            volatility = 0
+            session_max = current_price
+            session_min = current_price
+            signal = "📊 RECOPILANDO DATOS - Intenta en unos minutos"
+            signal_emoji = "⏳"
+        
+        # Formatear respuesta de texto para micro-trading
+        time_analyzed = len(recent_prices) * 5  # minutos
+        
+        response = f"⚡ **WoW Token US - Micro Trading ({time_analyzed} min)**\n\n"
+        response += f"**💰 Precio actual:** {formatter.format_price(current_price)} oro\n"
+        response += f"**🔗 Fuente:** {source.replace('_', ' ').title()}\n\n"
+        
+        response += f"**📊 Estadísticas de la sesión:**\n"
+        response += f"• 📈 Máximo: {formatter.format_price(session_max)} oro\n"
+        response += f"• 📉 Mínimo: {formatter.format_price(session_min)} oro\n"
+        response += f"• 🔄 Cambio: {formatter.format_price(abs(price_change))} oro ({formatter.format_percentage(percent_change)})\n"
+        response += f"• ⚡ Volatilidad: {formatter.format_price(int(volatility))} oro\n"
+        response += f"• 📊 Puntos: {len(recent_prices)} muestras\n\n"
+        
+        response += f"**{signal_emoji} SEÑAL DE TRADING:**\n"
+        response += f"{signal}\n\n"
+        
+        if chart_path:
+            response += f"📈 **Gráfico:** Análisis visual de {time_analyzed} minutos ✅\n"
+        else:
+            response += f"📊 **Gráfico:** Recopilando datos...\n"
+            
+        response += f"🕒 **Última actualización:** {formatter.format_timestamp()}\n"
+        response += f"⏱️ **Próxima actualización:** En 5 minutos"
+        
+        return response, chart_path
+        
+    except Exception as e:
+        logging.getLogger('Utils').error(f"Error generando reporte micro-trading: {e}")
+        formatted_price = formatter.format_price(current_price)
+        error_message = (f"⚡ **WoW Token US - Micro Trading:** {formatted_price} oro\n"
+                        f"⚠️ Error generando análisis: {e}\n"
+                        f"🕒 {formatter.format_timestamp()}")
+        return error_message, None
 
 # Test de utilidades
 async def test_utils():

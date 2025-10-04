@@ -334,8 +334,43 @@
       "price": 303205,
       "timestamp": "2025-10-03T16:39:54.804984",
       "source": "blizzard_official"
+    },
+    {
+      "price": 301676,
+      "timestamp": "2025-10-03T18:02:59.934640",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301676,
+      "timestamp": "2025-10-03T18:04:59.855752",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301676,
+      "timestamp": "2025-10-03T18:06:59.854317",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301676,
+      "timestamp": "2025-10-03T18:08:59.840927",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301676,
+      "timestamp": "2025-10-03T18:10:59.867287",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301676,
+      "timestamp": "2025-10-03T18:13:00.120023",
+      "source": "blizzard_official"
+    },
+    {
+      "price": 301676,
+      "timestamp": "2025-10-03T18:14:34.903085",
+      "source": "blizzard_official"
     }
   ],
-  "last_updated": "2025-10-03T16:39:54.805003",
-  "total_entries": 67
+  "last_updated": "2025-10-03T18:14:34.903095",
+  "total_entries": 74
 }

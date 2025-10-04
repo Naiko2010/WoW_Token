@@ -17,7 +17,7 @@ from dotenv import load_dotenv
 from api import WoWTokenAPI, get_current_wow_token_price
 from config import config_manager, get_guild_config, configure_guild
 from alerts import alert_manager, process_price_update, format_price_response
-from utils import add_price_to_history, generate_detail_report, format_simple_price
+from utils import add_price_to_history, generate_detail_report, generate_micro_trading_report, format_simple_price
 
 # Cargar variables de entorno
 load_dotenv()
@@ -381,6 +381,71 @@ async def detalle_command(interaction: discord.Interaction):
         embed = discord.Embed(
             title="❌ Error",
             description="Hubo un error al generar el reporte. Inténtalo nuevamente.",
+            color=0xff0000
+        )
+        await interaction.followup.send(embed=embed, ephemeral=True)
+
+@bot.tree.command(name="micro", description="Análisis de micro-trading: 1 hora con datos cada 5 minutos")
+async def micro_command(interaction: discord.Interaction):
+    """Comando para mostrar análisis de 1 hora con datos cada 5 minutos - Perfecto para micro-trading"""
+    
+    await interaction.response.defer()
+    
+    try:
+        # Obtener precio actual
+        async with WoWTokenAPI() as api:
+            price_data = await api.get_wow_token_price()
+        
+        if not price_data:
+            embed = discord.Embed(
+                title="❌ Error de API",
+                description="No se pudo obtener el precio actual. Inténtalo más tarde.",
+                color=0xff0000
+            )
+            await interaction.followup.send(embed=embed, ephemeral=True)
+            return
+        
+        current_price = price_data['price']
+        source = price_data['source']
+        
+        # Generar reporte de micro-trading
+        micro_report, chart_path = await generate_micro_trading_report(current_price, source)
+        
+        embed = discord.Embed(
+            title="⚡ WoW Token - Micro Trading (1 hora)",
+            description=micro_report,
+            color=0xff6b35  # Naranja para destacar que es análisis rápido
+        )
+        
+        # Enviar con gráfico de 1 hora si está disponible
+        if chart_path and os.path.exists(chart_path):
+            try:
+                # Crear archivo Discord para enviar
+                file = discord.File(chart_path, filename="wow_token_micro.png")
+                embed.set_image(url="attachment://wow_token_micro.png")
+                
+                await interaction.followup.send(embed=embed, file=file)
+                
+                # Limpiar archivo temporal después de enviarlo
+                try:
+                    os.remove(chart_path)
+                except:
+                    pass  # No es crítico si no se puede eliminar
+                    
+                logger.info(f"Análisis micro-trading enviado a {interaction.user} en {interaction.guild.name}")
+            except Exception as file_error:
+                logger.warning(f"Error enviando imagen micro, enviando solo texto: {file_error}")
+                await interaction.followup.send(embed=embed)
+        else:
+            # Enviar solo texto si no hay gráfico
+            await interaction.followup.send(embed=embed)
+            logger.info(f"Análisis micro-trading (solo texto) enviado a {interaction.user} en {interaction.guild.name}")
+    
+    except Exception as e:
+        logger.error(f"Error generando análisis micro-trading: {e}")
+        embed = discord.Embed(
+            title="❌ Error",
+            description="Hubo un error al generar el análisis de micro-trading. Inténtalo nuevamente.",
             color=0xff0000
         )
         await interaction.followup.send(embed=embed, ephemeral=True)

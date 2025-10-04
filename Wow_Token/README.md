@@ -17,7 +17,8 @@ Bot de Discord que monitorea automáticamente el precio del WoW Token en la regi
 |---------|-------------|----------|
 | `/agregar_bot <umbral>` | Configura alertas automáticas | Administrador |
 | `/preguntar_precio` | Consulta precio actual | Todos |
-| `/detalle` | Análisis detallado con gráfico | Todos |
+| `/detalle` | Análisis detallado con gráfico (3 días) | Todos |
+| `/micro` | **NUEVO** - Micro-trading (1 hora cada 5 min) | Todos |
 | `/eliminar_notificacion` | Desactiva alertas | Administrador |
 
 ## 🚀 Instalación Rápida
